@@ -16,7 +16,7 @@ Uma API simples em Node.js para gerenciar tickets de suporte. Este projeto foi c
 - `PUT /tickets/:id` - Atualiza os tickets
 - `PATCH /tickets/:id/close` - Fecha o tickets com solução
 
-## Tecnoligias
+## Tecnologias
 
 - Node.js
 - Módulo nativo HTTP
