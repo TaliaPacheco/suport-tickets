@@ -1,33 +1,32 @@
 # Support Tickets API
 
-A simple Node.js API for managing support tickets. This project was created as a study project to practice Node.js and RESTful API concepts.
+Uma API simples em Node.js para gerenciar tickets de suporte. Este projeto foi criado como um estudo para praticar Node.js e conceitos de APIs RESTful.
 
 ## Features
 
-- Create support tickets
-- List all tickets
-- Update ticket details
-- Close tickets with solution
-- JSON-based database for simplicity
+- Criar tickets de suporte
+- Listar todos os tickets
+- Atualizar detalhes de um ticket
+- Fechar tickets com uma solução
 
 ## API Endpoints
 
-- `POST /tickets` - Create a new ticket
-- `GET /tickets` - List all tickets
-- `PUT /tickets/:id` - Update ticket details
-- `PATCH /tickets/:id/close` - Close a ticket with solution
+- `POST /tickets` - Cria um novo ticket
+- `GET /tickets` - Lista todos os tickets
+- `PUT /tickets/:id` - Atualiza os tickets
+- `PATCH /tickets/:id/close` - Fecha o tickets com solução
 
-## Technologies
+## Tecnoligias
 
 - Node.js
-- Native HTTP module
-- File system for data persistence
-- JSON for data storage
+- Módulo nativo HTTP
+- Sistema de arquivos (File System) para persistência de dados
+- JSON como formato de armazenamento
 
-## Getting Started
+## Como começar
 
-1. Clone the repository
-2. Install dependencies:
+1. Clone o repositorio
+2. Instale as dependências:
    ```bash
    npm install
    ```
@@ -36,13 +35,13 @@ A simple Node.js API for managing support tickets. This project was created as a
    npm start
    ```
 
-## Project Structure
+## Estrutura do Projeto
 
 ```
 src/
-├── controllers/    # Route controllers
-├── database/      # Database management
-├── middlewares/   # Request middlewares
-├── routes/        # Route definitions
-└── utils/         # Utility functions
+├── controllers/    # Controladores de rotas
+├── database/      # Gerenciamento do banco de dados
+├── middlewares/   # Middlewares das requisições
+├── routes/        # Definições de rotas
+└── utils/         # Funções utilitárias
 ```
